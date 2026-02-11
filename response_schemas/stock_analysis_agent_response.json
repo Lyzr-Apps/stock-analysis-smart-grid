@@ -1,0 +1,47 @@
+{
+  "agent_name": "Stock Analysis Agent",
+  "agent_id": "698bc4d643f032105a61b3f8",
+  "agent_purpose": "Analyzes stock portfolio and sends email reports",
+  "description": "Stock analysis agent that fetches real-time data and sends morning reports via Gmail",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Stock Analysis Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": "2026-02-10T23:54:27.634063",
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "Your query is quite general\u2014I'd be happy to help if you could clarify what type of response you need. The search results contain examples across several categories:\n\n**Customer Service Response** (for handling inquiries):\n\"Hello [Customer Name], Thank you for reaching out! I'm here to help you with [issue]. To best assist you, could you please provide [specific information needed]? Once I have these details, I'll be able to resolve your query promptly. Thanks in advance, [Your Name]\"[2]\n\n**Positive Review Response** (for thanking customers):\n\"Thanks so much, [Name]! We genuinely appreciate your fantastic review and feedback. Hearing that [specific detail from review] means a lot to us. If you ever have questions or suggestions, feel free to reach out\u2014we'd love to hear from you.\"[1]\n\n**Follow-up Email Response** (after previous interaction):\n\"Hello [Customer Name], I hope you're doing well. I wanted to follow up regarding [previous issue/topic]. Have you been able to resolve this? I'm here if you need any additional assistance. Best, [Your Name]\"[4]\n\nCould you specify which of these\u2014or another type of response entirely\u2014would be most useful for your situation? For example, are you looking for a response to a customer inquiry, a review, an email, or something else?",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)",
+  "actual_test_response": {
+    "raw_text": "# Stock Market Analysis Report\n\n## Data Limitation\n\nI can provide a detailed analysis for **AAPL** based on the available search results, but I do not have sufficient market data for **MSFT** (Microsoft) or **GOOGL** (Alphabet) to deliver a complete analysis. To provide comprehensive coverage of all three stocks, I would need current pricing, technical indicators, and news data for Microsoft and Google.\n\n## Apple (AAPL) Analysis\n\n### Price Performance\n\n**AAPL closed at $278.12 on February 6, 2026**, following a strong rally in early February.[6] The stock gained 3.0% on February 2, 2026, closing at $268.115 on volume of 40.03 million shares, up significantly from the open of $260.03.[4] This momentum reflects recovery from the company's blockbuster earnings release in late January.\n\n### Recent Earnings & Fundamentals\n\nApple delivered exceptional Q1 2026 results with **quarterly revenue of $143.8 billion (up 16% year-over-year)** and **diluted EPS of $2.84 (up 19% year-over-year)**.[5] The **iPhone 17 lineup drove record revenue of $85.3 billion (up 23%)**, demonstrating powerful demand momentum and a sharp rebound in China.[1] Apple CFO Kevan Parekh noted the company is now in \"supply chase mode\" to meet customer demand, indicating strong momentum but potential near-term supply constraints.[3]\n\n### Analyst Sentiment & Price Targets\n\nWall Street sentiment remains **bullish with a Moderate Buy consensus**.[1] Recent analyst actions include:\n\n- **Wedbush** (Dan Ives): Outperform rating, $350 price target, emphasizing AI catalysts\n- **JPMorgan**: Overweight, raised target from $315 to $325\n- **Goldman Sachs**: Buy, lifted target from $320 to $330\n- **Bernstein SocGen**: Outperform, $325 target\n\nThe **average price target ranges from $287\u2013$305, implying 8\u201315% upside** from early February levels.[1]\n\n### Key Catalysts & Risks\n\n**Positive drivers:** Strong iPhone 17 cycle, Apple Intelligence features, improving App Store spending momentum, resilient margins supported by long-term supplier contracts, and a massive 2.5+ billion active device base.[1][2]\n\n**Concerns:** Rising memory chip costs creating margin pressure, potential supply chain constraints limiting revenue growth, European regulatory scrutiny on App Store payment rules, and elevated valuation with a trailing P/E ratio of 34.14x versus the sector median of 23.99x.[2][3] Analysts note the stock requires a consolidation period and cooler valuation before sustaining moves above $300.[3]\n\n### Technical Outlook\n\nThe stock has shown **high sensitivity to sentiment shifts and earnings updates**, with traders closely monitoring iPhone demand indicators and services metrics.[2] Recent volatility reflects the market's focus on execution, with potential for continued swings based on supply chain clarity and regulatory developments.\n\n---\n\n**To provide equivalent analysis for MSFT and GOOGL, please provide search results containing current market data, technical indicators, recent earnings information, and analyst commentary for these stocks.**"
+  },
+  "test_passed": false
+}
